@@ -1,6 +1,6 @@
 cask "homeade" do
-  version "0.5.51"
-  sha256 "5eddc5af65f281d1a5cb82fc0679e9fcf94cfe6d260391bbc16fb059e4b0189c"
+  version "0.5.52"
+  sha256 "c0431e745a9fa7c3fa36023a12779139b98dc5c8f03a67aa35da3cbd59ce97c7"
 
   url "https://downloads.embry.dev/HomeADE-#{version}.dmg"
   name "HomeADE"
